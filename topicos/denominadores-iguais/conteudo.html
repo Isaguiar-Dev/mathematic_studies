@@ -3,15 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Conteúdo - Denominadores Iguais</title>
+    <title>Denominadores Iguais - Metemática</title>
     <link rel="stylesheet" href="../../assets/css/style.css">
     <link rel="stylesheet" href="../../assets/css/responsive.css">
+    <link rel="stylesheet" href="../../assets/css/fractions.css">
 </head>
 <body>
     <div class="container">
-        <h1>Conteúdo - Denominadores Iguais</h1>
-        <p>Em breve, conteúdo sobre soma e subtração de frações com denominadores iguais.</p>
-        <a href="../../index.html" class="btn-primary">Voltar</a>
+        <a href="../../index.html" class="btn-secondary" style="margin-bottom: 20px; display: inline-block;">⬅️ Voltar ao Início</a>
+        
+        <h1>Soma e Subtração (Denominadores Iguais)</h1>
+        <p class="subtitle">A regra mais fácil das frações!</p>
+
+        <div class="content-card">
+            <h2>O que são denominadores?</h2>
+            <p>Em uma fração, o número de baixo é o <strong>denominador</strong>. Ele nos diz em quantas partes o todo foi dividido. O número de cima é o <strong>numerador</strong>, que diz quantas partes estamos usando.</p>
+            
+            <div class="fraction-example">
+                <span class="fraction">
+                    <span class="numerator">3</span>
+                    <span class="denominator">4</span>
+                </span>
+                <span>   numerador (quantas partes eu tenho) / denominador (em quantas partes o todo foi dividido)</span>
+            </div>
+        </div>
+
+        <div class="content-card">
+            <h2>A Regra de Ouro ✨</h2>
+            <p>Quando as frações têm o <strong>mesmo denominador</strong>, a regra é muito simples:</p>
+            <p><strong>1. Mantenha o denominador:</strong> O número de baixo não muda!</p>
+            <p><strong>2. Some ou subtraia os numeradores:</strong> Faça a conta apenas com os números de cima.</p>
+        </div>
+
+        <div class="content-card">
+            <h2>Exemplo de Soma ➕</h2>
+            <p>Vamos somar 1/4 + 2/4:</p>
+            <div class="fraction-example">
+                <span class="fraction">
+                    <span class="numerator">1</span>
+                    <span class="denominator">4</span>
+                </span>
+                <span class="operator">+</span>
+                <span class="fraction">
+                    <span class="numerator">2</span>
+                    <span class="denominator">4</span>
+                </span>
+                <span class="operator">=</span>
+                <span class="fraction">
+                    <span class="numerator">1 + 2</span>
+                    <span class="denominator">4</span>
+                </span>
+                <span class="operator">=</span>
+                <span class="fraction">
+                    <span class="numerator">3</span>
+                    <span class="denominator">4</span>
+                </span>
+            </div>
+            <p>Como os denominadores eram iguais (4), nós apenas o repetimos e somamos os numeradores (1 + 2 = 3).</p>
+        </div>
+
+        <div class="content-card">
+            <h2>Exemplo de Subtração ➖</h2>
+            <p>Agora, vamos subtrair 5/6 - 2/6:</p>
+            <div class="fraction-example">
+                <span class="fraction">
+                    <span class="numerator">5</span>
+                    <span class="denominator">6</span>
+                </span>
+                <span class="operator">-</span>
+                <span class="fraction">
+                    <span class="numerator">2</span>
+                    <span class="denominator">6</span>
+                </span>
+                <span class="operator">=</span>
+                <span class="fraction">
+                    <span class="numerator">5 - 2</span>
+                    <span class="denominator">6</span>
+                </span>
+                <span class="operator">=</span>
+                <span class="fraction">
+                    <span class="numerator">3</span>
+                    <span class="denominator">6</span>
+                </span>
+            </div>
+            <p>A mesma coisa: mantivemos o denominador 6 e subtraímos os numeradores (5 - 2 = 3).</p>
+        </div>
+
+        <div class="action-buttons">
+            <a href="macetes.html" class="btn-secondary">Ver Macetes 💡</a>
+            <a href="exercicios.html" class="btn-primary">Praticar com Exercícios ✏️</a>
+        </div>
     </div>
+    <style>
+        .content-card { background: #121212; padding: 20px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--primary); }
+        .fraction-example { display: flex; align-items: center; justify-content: center; font-size: 1.5em; margin: 20px 0; flex-wrap: wrap; }
+        .operator { margin: 0 15px; font-weight: bold; color: var(--primary); }
+        .action-buttons { text-align: center; margin-top: 30px; }
+    </style>
 </body>
 </html>

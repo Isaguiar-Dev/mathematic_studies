@@ -6,12 +6,152 @@
     <title>Exercícios - Denominadores Iguais</title>
     <link rel="stylesheet" href="../../assets/css/style.css">
     <link rel="stylesheet" href="../../assets/css/responsive.css">
+    <link rel="stylesheet" href="../../assets/css/fractions.css">
 </head>
 <body>
     <div class="container">
-        <h1>Exercícios - Denominadores Iguais</h1>
-        <p>Em breve, exercícios interativos sobre soma e subtração de frações com denominadores iguais.</p>
-        <a href="../../index.html" class="btn-primary">Voltar</a>
+        <a href="conteudo.html" class="btn-secondary" style="margin-bottom: 20px; display: inline-block;">⬅️ Voltar ao Conteúdo</a>
+
+        <h1>Exercícios Práticos</h1>
+        <p class="subtitle">Teste seus conhecimentos!</p>
+
+        <!-- Exercício 1 -->
+        <div class="exercise-card" id="ex1">
+            <p><strong>1.</strong> Qual o resultado da soma abaixo?</p>
+            <div class="fraction-example">
+                <span class="fraction"><span class="numerator">2</span><span class="denominator">7</span></span>
+                <span class="operator">+</span>
+                <span class="fraction"><span class="numerator">3</span><span class="denominator">7</span></span>
+            </div>
+            <div class="options">
+                <button onclick="checkAnswer('ex1', '5/7')">5/7</button>
+                <button onclick="checkAnswer('ex1', '5/14')">5/14</button>
+                <button onclick="checkAnswer('ex1', '6/7')">6/7</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 2 -->
+        <div class="exercise-card" id="ex2">
+            <p><strong>2.</strong> Ana comeu 3/8 de uma barra de chocolate e depois comeu mais 4/8. Quanto ela comeu no total?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex2', '7/8')">7/8</button>
+                <button onclick="checkAnswer('ex2', '7/16')">7/16</button>
+                <button onclick="checkAnswer('ex2', '1/8')">1/8</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 3 -->
+        <div class="exercise-card" id="ex3">
+            <p><strong>3.</strong> Qual o resultado da subtração?</p>
+            <div class="fraction-example">
+                <span class="fraction"><span class="numerator">9</span><span class="denominator">10</span></span>
+                <span class="operator">-</span>
+                <span class="fraction"><span class="numerator">4</span><span class="denominator">10</span></span>
+            </div>
+            <div class="options">
+                <button onclick="checkAnswer('ex3', '5/0')">5/0</button>
+                <button onclick="checkAnswer('ex3', '13/10')">13/10</button>
+                <button onclick="checkAnswer('ex3', '5/10')">5/10</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 4 -->
+        <div class="exercise-card" id="ex13">
+            <p><strong>4.</strong> 1/5 + 3/5 = ?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex13', '4/10')">4/10</button>
+                <button onclick="checkAnswer('ex13', '4/5')">4/5</button>
+                <button onclick="checkAnswer('ex13', '2/5')">2/5</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 5 -->
+        <div class="exercise-card" id="ex14">
+            <p><strong>5.</strong> 7/9 - 2/9 = ?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex14', '5/9')">5/9</button>
+                <button onclick="checkAnswer('ex14', '5/0')">5/0</button>
+                <button onclick="checkAnswer('ex14', '9/9')">9/9</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 6 -->
+        <div class="exercise-card" id="ex15">
+            <p><strong>6.</strong> Se você tem 10/12 de um bolo e come 3/12, quanto sobra?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex15', '13/12')">13/12</button>
+                <button onclick="checkAnswer('ex15', '7/12')">7/12</button>
+                <button onclick="checkAnswer('ex15', '7/0')">7/0</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 7 -->
+        <div class="exercise-card" id="ex16">
+            <p><strong>7.</strong> 2/15 + 4/15 + 1/15 = ?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex16', '7/15')">7/15</button>
+                <button onclick="checkAnswer('ex16', '7/45')">7/45</button>
+                <button onclick="checkAnswer('ex16', '6/15')">6/15</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 8 -->
+        <div class="exercise-card" id="ex17">
+            <p><strong>8.</strong> 11/20 - 5/20 = ?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex17', '6/20')">6/20</button>
+                <button onclick="checkAnswer('ex17', '16/20')">16/20</button>
+                <button onclick="checkAnswer('ex17', '6/0')">6/0</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 9 -->
+        <div class="exercise-card" id="ex18">
+            <p><strong>9.</strong> Numa corrida, 3/10 dos atletas desistiram. Que fração dos atletas completou a corrida?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex18', '3/10')">3/10</button>
+                <button onclick="checkAnswer('ex18', '13/10')">13/10</button>
+                <button onclick="checkAnswer('ex18', '7/10')">7/10</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 10 -->
+        <div class="exercise-card" id="ex19">
+            <p><strong>10.</strong> 1/8 + 2/8 + 4/8 = ?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex19', '7/8')">7/8</button>
+                <button onclick="checkAnswer('ex19', '7/24')">7/24</button>
+                <button onclick="checkAnswer('ex19', '6/8')">6/8</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+        
     </div>
+
+    <script src="../../assets/js/exercises.js"></script>
+    <style>
+        .exercise-card { background: #121212; padding: 20px; border-radius: 10px; margin-bottom: 20px; }
+        .fraction-example { display: flex; align-items: center; justify-content: center; font-size: 1.5em; margin: 20px 0; }
+        .operator { margin: 0 15px; font-weight: bold; color: var(--primary); }
+        .options { display: flex; justify-content: center; gap: 15px; margin-top: 20px; flex-wrap: wrap; }
+        .options button { 
+            font-family: 'Poppins', sans-serif; font-size: 1.2em; padding: 10px 20px;
+            background-color: var(--bg-card); color: var(--primary); border: 2px solid var(--primary);
+            border-radius: 8px; cursor: pointer; transition: all 0.2s;
+        }
+        .options button:hover { background-color: var(--primary); color: var(--text-main); }
+        .feedback { margin-top: 20px; text-align: center; font-size: 1.2em; font-weight: bold; }
+        .feedback.correct { color: var(--success); }
+        .feedback.incorrect { color: var(--error); }
+    </style>
 </body>
 </html>

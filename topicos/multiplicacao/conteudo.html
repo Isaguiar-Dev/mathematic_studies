@@ -3,15 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Conteúdo - Multiplicação e Divisão</title>
+    <title>Multiplicação e Divisão - Metemática</title>
     <link rel="stylesheet" href="../../assets/css/style.css">
     <link rel="stylesheet" href="../../assets/css/responsive.css">
+    <link rel="stylesheet" href="../../assets/css/fractions.css">
 </head>
 <body>
     <div class="container">
-        <h1>Conteúdo - Multiplicação e Divisão</h1>
-        <p>Em breve, conteúdo sobre multiplicação e divisão de frações.</p>
-        <a href="../../index.html" class="btn-primary">Voltar</a>
+        <a href="../../index.html" class="btn-secondary" style="margin-bottom: 20px; display: inline-block;">⬅️ Voltar ao Início</a>
+        
+        <h1>Multiplicação e Divisão de Frações</h1>
+        <p class="subtitle">Mais fácil do que parece!</p>
+
+        <div class="content-card">
+            <h2>Multiplicação de Frações ✖️</h2>
+            <p>A regra da multiplicação é a mais direta de todas. Você não precisa se preocupar com o MMC!</p>
+            <p><strong>Regra:</strong> Multiplique os de cima pelos de cima, e os de baixo pelos de baixo.</p>
+            
+            <p>Vamos usar o exemplo: <strong>2/3 * 1/5</strong></p>
+            <div class="fraction-example">
+                <span class="fraction"><span class="numerator">2</span><span class="denominator">3</span></span>
+                <span class="operator">✖️</span>
+                <span class="fraction"><span class="numerator">1</span><span class="denominator">5</span></span>
+                <span class="operator">=</span>
+                <span class="fraction"><span class="numerator">2 * 1</span><span class="denominator">3 * 5</span></span>
+                <span class="operator">=</span>
+                <span class="fraction"><span class="numerator">2</span><span class="denominator">15</span></span>
+            </div>
+            <p>Simples assim! Numerador com numerador, denominador com denominador.</p>
+        </div>
+        
+        <div class="content-card">
+            <h2>Divisão de Frações ➗</h2>
+            <p>A divisão usa um truque muito esperto para virar uma multiplicação.</p>
+            <p><strong>Regra:</strong> Mantenha a primeira fração e multiplique pelo <strong>inverso</strong> da segunda.</p>
+
+            <p>Vamos usar o exemplo: <strong>1/2 ➗ 3/4</strong></p>
+            <p><strong>Passo 1:</strong> Mantenha a primeira fração (1/2).</p>
+            <p><strong>Passo 2:</strong> Inverta a segunda fração. O que era 3/4 vira 4/3.</p>
+            <p><strong>Passo 3:</strong> Troque o sinal de divisão por multiplicação e resolva!</p>
+
+            <div class="fraction-example">
+                <span class="fraction"><span class="numerator">1</span><span class="denominator">2</span></span>
+                <span class="operator">➗</span>
+                <span class="fraction"><span class="numerator">3</span><span class="denominator">4</span></span>
+                <span class="operator">➡️</span>
+                <span class="fraction"><span class="numerator">1</span><span class="denominator">2</span></span>
+                <span class="operator">✖️</span>
+                <span class="fraction"><span class="numerator">4</span><span class="denominator">3</span></span>
+                <span class="operator">=</span>
+                <span class="fraction"><span class="numerator">4</span><span class="denominator">6</span></span>
+            </div>
+            <p>O resultado é 4/6. (Que depois podemos simplificar para 2/3, mas isso é para o próximo tópico!)</p>
+        </div>
+
+        <div class="action-buttons">
+            <a href="macetes.html" class="btn-secondary">Ver Macetes 💡</a>
+            <a href="exercicios.html" class="btn-primary">Praticar com Exercícios ✏️</a>
+        </div>
     </div>
+    <style>
+        .content-card { background: #121212; padding: 20px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--primary); }
+        .fraction-example { display: flex; align-items: center; justify-content: center; font-size: 1.5em; margin: 20px 0; flex-wrap: wrap; }
+        .operator { margin: 0 15px; font-weight: bold; color: var(--primary); }
+        .action-buttons { text-align: center; margin-top: 30px; }
+    </style>
 </body>
 </html>

@@ -6,12 +6,140 @@
     <title>Exercícios - Denominadores Diferentes</title>
     <link rel="stylesheet" href="../../assets/css/style.css">
     <link rel="stylesheet" href="../../assets/css/responsive.css">
+    <link rel="stylesheet" href="../../assets/css/fractions.css">
 </head>
 <body>
     <div class="container">
-        <h1>Exercícios - Denominadores Diferentes</h1>
-        <p>Em breve, exercícios interativos sobre soma e subtração de frações com denominadores diferentes.</p>
-        <a href="../../index.html" class="btn-primary">Voltar</a>
+        <a href="conteudo.html" class="btn-secondary" style="margin-bottom: 20px; display: inline-block;">⬅️ Voltar ao Conteúdo</a>
+
+        <h1>Exercícios Práticos</h1>
+        <p class="subtitle">Teste seus conhecimentos sobre MMC!</p>
+
+        <!-- Exercício 1 -->
+        <div class="exercise-card" id="ex4">
+            <p><strong>1.</strong> Qual o resultado da soma 1/2 + 1/3?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex4', '2/5')">2/5</button>
+                <button onclick="checkAnswer('ex4', '5/6')">5/6</button>
+                <button onclick="checkAnswer('ex4', '2/6')">2/6</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 2 -->
+        <div class="exercise-card" id="ex5">
+            <p><strong>2.</strong> Qual o resultado da subtração 3/4 - 1/6?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex5', '2/2')">2/2</button>
+                <button onclick="checkAnswer('ex5', '7/12')">7/12</button>
+                <button onclick="checkAnswer('ex5', '2/12')">2/12</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 3 -->
+        <div class="exercise-card" id="ex6">
+            <p><strong>3.</strong> Para somar 1/5 e 3/10, qual é o MMC que devemos usar?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex6', '50')">50</button>
+                <button onclick="checkAnswer('ex6', '15')">15</button>
+                <button onclick="checkAnswer('ex6', '10')">10</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 4 -->
+        <div class="exercise-card" id="ex20">
+            <p><strong>4.</strong> 2/3 + 1/6 = ?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex20', '3/9')">3/9</button>
+                <button onclick="checkAnswer('ex20', '5/6')">5/6</button>
+                <button onclick="checkAnswer('ex20', '3/6')">3/6</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 5 -->
+        <div class="exercise-card" id="ex21">
+            <p><strong>5.</strong> 7/8 - 1/2 = ?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex21', '6/6')">6/6</button>
+                <button onclick="checkAnswer('ex21', '3/8')">3/8</button>
+                <button onclick="checkAnswer('ex21', '6/8')">6/8</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 6 -->
+        <div class="exercise-card" id="ex22">
+            <p><strong>6.</strong> Qual o resultado de 1/1 + 1/2?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex22', '2/3')">2/3</button>
+                <button onclick="checkAnswer('ex22', '3/2')">3/2</button>
+                <button onclick="checkAnswer('ex22', '2/2')">2/2</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 7 -->
+        <div class="exercise-card" id="ex23">
+            <p><strong>7.</strong> 4/5 - 1/3 = ?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex23', '3/2')">3/2</button>
+                <button onclick="checkAnswer('ex23', '7/15')">7/15</button>
+                <button onclick="checkAnswer('ex23', '3/15')">3/15</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 8 -->
+        <div class="exercise-card" id="ex24">
+            <p><strong>8.</strong> O MMC de 3 e 7 é?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex24', '10')">10</button>
+                <button onclick="checkAnswer('ex24', '21')">21</button>
+                <button onclick="checkAnswer('ex24', '42')">42</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 9 -->
+        <div class="exercise-card" id="ex25">
+            <p><strong>9.</strong> 5/6 + 1/4 = ? (Lembre-se do MMC de 6 e 4)</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex25', '13/12')">13/12</button>
+                <button onclick="checkAnswer('ex25', '6/10')">6/10</button>
+                <button onclick="checkAnswer('ex25', '11/12')">11/12</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 10 -->
+        <div class="exercise-card" id="ex26">
+            <p><strong>10.</strong> 9/10 - 3/5 = ?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex26', '6/5')">6/5</button>
+                <button onclick="checkAnswer('ex26', '6/10')">6/10</button>
+                <button onclick="checkAnswer('ex26', '3/10')">3/10</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+        
     </div>
+
+    <script src="../../assets/js/exercises.js"></script>
+    <style>
+        .exercise-card { background: #121212; padding: 20px; border-radius: 10px; margin-bottom: 20px; }
+        .options { display: flex; justify-content: center; gap: 15px; margin-top: 20px; flex-wrap: wrap; }
+        .options button { 
+            font-family: 'Poppins', sans-serif; font-size: 1.2em; padding: 10px 20px;
+            background-color: var(--bg-card); color: var(--primary); border: 2px solid var(--primary);
+            border-radius: 8px; cursor: pointer; transition: all 0.2s;
+        }
+        .options button:hover { background-color: var(--primary); color: var(--text-main); }
+        .feedback { margin-top: 20px; text-align: center; font-size: 1.2em; font-weight: bold; }
+        .feedback.correct { color: var(--success); }
+        .feedback.incorrect { color: var(--error); }
+    </style>
 </body>
 </html>

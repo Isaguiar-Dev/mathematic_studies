@@ -3,15 +3,142 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exercícios - Simplificação de Frações</title>
+    <title>Exercícios - Simplificação</title>
     <link rel="stylesheet" href="../../assets/css/style.css">
     <link rel="stylesheet" href="../../assets/css/responsive.css">
+    <link rel="stylesheet" href="../../assets/css/fractions.css">
 </head>
 <body>
     <div class="container">
-        <h1>Exercícios - Simplificação de Frações</h1>
-        <p>Em breve, exercícios interativos sobre simplificação de frações.</p>
-        <a href="../../index.html" class="btn-primary">Voltar</a>
+        <a href="conteudo.html" class="btn-secondary" style="margin-bottom: 20px; display: inline-block;">⬅️ Voltar ao Conteúdo</a>
+
+        <h1>Exercícios Práticos</h1>
+        <p class="subtitle">Vamos deixar as frações nos trinques!</p>
+
+        <!-- Exercício 1 -->
+        <div class="exercise-card" id="ex10">
+            <p><strong>1.</strong> Qual é a forma simplificada da fração 8/12?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex10', '4/6')">4/6</button>
+                <button onclick="checkAnswer('ex10', '2/3')">2/3</button>
+                <button onclick="checkAnswer('ex10', '8/12')">Não simplifica</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 2 -->
+        <div class="exercise-card" id="ex11">
+            <p><strong>2.</strong> A fração 7/13 pode ser simplificada?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex11', 'sim')">Sim, para 1/2</button>
+                <button onclick="checkAnswer('ex11', 'nao')">Não, ela é irredutível</button>
+                <button onclick="checkAnswer('ex11', 'sim_7')">Sim, por 7</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 3 -->
+        <div class="exercise-card" id="ex12">
+            <p><strong>3.</strong> Para simplificar a fração 20/30 de uma só vez, qual o melhor número (MDC) para usar?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex12', '2')">2</button>
+                <button onclick="checkAnswer('ex12', '5')">5</button>
+                <button onclick="checkAnswer('ex12', '10')">10</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 4 -->
+        <div class="exercise-card" id="ex34">
+            <p><strong>4.</strong> Simplifique a fração 15/25.</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex34', '3/5')">3/5</button>
+                <button onclick="checkAnswer('ex34', '5/3')">5/3</button>
+                <button onclick="checkAnswer('ex34', '1/2')">1/2</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 5 -->
+        <div class="exercise-card" id="ex35">
+            <p><strong>5.</strong> A fração 10/11 pode ser simplificada?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex35', 'sim')">Sim</button>
+                <button onclick="checkAnswer('ex35', 'nao')">Não</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 6 -->
+        <div class="exercise-card" id="ex36">
+            <p><strong>6.</strong> Qual a forma irredutível da fração 24/36?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex36', '12/18')">12/18</button>
+                <button onclick="checkAnswer('ex36', '4/6')">4/6</button>
+                <button onclick="checkAnswer('ex36', '2/3')">2/3</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 7 -->
+        <div class="exercise-card" id="ex37">
+            <p><strong>7.</strong> A fração 50/100 é equivalente a qual fração mais simples?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex37', '1/2')">1/2</button>
+                <button onclick="checkAnswer('ex37', '5/10')">5/10</button>
+                <button onclick="checkAnswer('ex37', '25/50')">25/50</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 8 -->
+        <div class="exercise-card" id="ex38">
+            <p><strong>8.</strong> Se simplificarmos 18/27 por 9, qual o resultado?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex38', '2/3')">2/3</button>
+                <button onclick="checkAnswer('ex38', '3/2')">3/2</button>
+                <button onclick="checkAnswer('ex38', '9/18')">9/18</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 9 -->
+        <div class="exercise-card" id="ex39">
+            <p><strong>9.</strong> Qual das frações abaixo NÃO pode ser simplificada?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex39', '9/12')">9/12</button>
+                <button onclick="checkAnswer('ex39', '13/15')">13/15</button>
+                <button onclick="checkAnswer('ex39', '10/20')">10/20</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 10 -->
+        <div class="exercise-card" id="ex40">
+            <p><strong>10.</strong> Simplificar 40/60 é o mesmo que:</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex40', '4/6')">4/6</button>
+                <button onclick="checkAnswer('ex40', '20/30')">20/30</button>
+                <button onclick="checkAnswer('ex40', 'todas')">Todas as alternativas estão corretas</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+        
     </div>
+
+    <script src="../../assets/js/exercises.js"></script>
+    <style>
+        .exercise-card { background: #121212; padding: 20px; border-radius: 10px; margin-bottom: 20px; }
+        .options { display: flex; justify-content: center; gap: 15px; margin-top: 20px; flex-wrap: wrap; }
+        .options button { 
+            font-family: 'Poppins', sans-serif; font-size: 1.2em; padding: 10px 20px;
+            background-color: var(--bg-card); color: var(--primary); border: 2px solid var(--primary);
+            border-radius: 8px; cursor: pointer; transition: all 0.2s;
+        }
+        .options button:hover { background-color: var(--primary); color: var(--text-main); }
+        .feedback { margin-top: 20px; text-align: center; font-size: 1.2em; font-weight: bold; }
+        .feedback.correct { color: var(--success); }
+        .feedback.incorrect { color: var(--error); }
+    </style>
 </body>
 </html>
