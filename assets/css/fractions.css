@@ -1,0 +1,19 @@
+.fraction {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0 0.2em;
+    text-align: center;
+}
+
+.fraction > span {
+    display: block;
+    padding: 0 0.3em;
+}
+
+.fraction .numerator {
+    border-bottom: 2px solid var(--text-main);
+}
+
+.fraction .denominator {
+    border-top: 2px solid transparent;
+}

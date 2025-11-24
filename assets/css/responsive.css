@@ -1,0 +1,49 @@
+/* Tablet: 768px - 1024px */
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    h1 {
+        font-size: 2.2em;
+    }
+
+    .card h4 {
+        font-size: 1.2em;
+    }
+}
+
+/* Mobile: < 768px */
+@media (max-width: 767px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    .subtitle {
+        font-size: 1em;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .btn-primary, .btn-secondary {
+        padding: 12px 18px;
+        width: calc(100% - 36px);
+        box-sizing: border-box;
+    }
+}
