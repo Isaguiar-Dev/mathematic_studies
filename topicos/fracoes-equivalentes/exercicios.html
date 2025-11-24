@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios - Frações Equivalentes</title>
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../../assets/css/responsive.css">
+    <link rel="stylesheet" href="../../assets/css/fractions.css">
+</head>
+<body>
+    <div class="container">
+        <a href="conteudo.html" class="btn-secondary" style="margin-bottom: 20px; display: inline-block;">⬅️ Voltar à Aula</a>
+
+        <h1>Exercícios Práticos</h1>
+        <p class="subtitle">Vamos encontrar as frações "gêmeas"!</p>
+
+        <!-- Exercício 1 -->
+        <div class="exercise-card" id="ex41">
+            <p><strong>1.</strong> Qual fração é equivalente a 1/2?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex41', '2/3')">2/3</button>
+                <button onclick="checkAnswer('ex41', '3/4')">3/4</button>
+                <button onclick="checkAnswer('ex41', '5/10')">5/10</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 2 -->
+        <div class="exercise-card" id="ex42">
+            <p><strong>2.</strong> Para achar uma fração equivalente a 2/5, podemos multiplicar o numerador e o denominador por qual número?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex42', 'qualquer')">Qualquer número (menos o zero)</button>
+                <button onclick="checkAnswer('ex42', 'so_2')">Apenas por 2</button>
+                <button onclick="checkAnswer('ex42', 'so_5')">Apenas por 5</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 3 -->
+        <div class="exercise-card" id="ex43">
+            <p><strong>3.</strong> Complete a fração para que seja equivalente: 3/4 = ?/8</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex43', '5')">5</button>
+                <button onclick="checkAnswer('ex43', '6')">6</button>
+                <button onclick="checkAnswer('ex43', '7')">7</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 4 -->
+        <div class="exercise-card" id="ex44">
+            <p><strong>4.</strong> A fração 10/20 é equivalente a qual das abaixo?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex44', '1/2')">1/2</button>
+                <button onclick="checkAnswer('ex44', '1/3')">1/3</button>
+                <button onclick="checkAnswer('ex44', '10/10')">10/10</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 5 -->
+        <div class="exercise-card" id="ex45">
+            <p><strong>5.</strong> As frações 2/3 e 4/5 são equivalentes?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex45', 'sim')">Sim</button>
+                <button onclick="checkAnswer('ex45', 'nao')">Não</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 6 -->
+        <div class="exercise-card" id="ex46">
+            <p><strong>6.</strong> Qual fração NÃO é equivalente a 1/3?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex46', '2/6')">2/6</button>
+                <button onclick="checkAnswer('ex46', '3/9')">3/9</button>
+                <button onclick="checkAnswer('ex46', '4/10')">4/10</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 7 -->
+        <div class="exercise-card" id="ex47">
+            <p><strong>7.</strong> Simplificar uma fração é o mesmo que achar uma fração...</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex47', 'maior')">Maior</button>
+                <button onclick="checkAnswer('ex47', 'equivalente')">Equivalente</button>
+                <button onclick="checkAnswer('ex47', 'diferente')">Com valor diferente</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 8 -->
+        <div class="exercise-card" id="ex48">
+            <p><strong>8.</strong> Complete a fração: 5/6 = 20/?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex48', '24')">24</button>
+                <button onclick="checkAnswer('ex48', '30')">30</button>
+                <button onclick="checkAnswer('ex48', '11')">11</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 9 -->
+        <div class="exercise-card" id="ex49">
+            <p><strong>9.</strong> 3/7 é equivalente a qual fração?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex49', '6/14')">6/14</button>
+                <button onclick="checkAnswer('ex49', '7/3')">7/3</button>
+                <button onclick="checkAnswer('ex49', '30/77')">30/77</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+
+        <!-- Exercício 10 -->
+        <div class="exercise-card" id="ex50">
+            <p><strong>10.</strong> Usando a "prova do X", 1/5 e 3/15 são equivalentes?</p>
+            <div class="options">
+                <button onclick="checkAnswer('ex50', 'sim')">Sim, pois 1*15 e 5*3 dão o mesmo resultado</button>
+                <button onclick="checkAnswer('ex50', 'nao')">Não, pois 1*5 e 15*3 são diferentes</button>
+            </div>
+            <div class="feedback"></div>
+        </div>
+        
+    </div>
+
+    <script src="../../assets/js/exercises.js"></script>
+    <style>
+        .exercise-card { background: #121212; padding: 20px; border-radius: 10px; margin-bottom: 20px; }
+        .options { display: flex; justify-content: center; gap: 15px; margin-top: 20px; flex-wrap: wrap; }
+        .options button { 
+            font-family: 'Poppins', sans-serif; font-size: 1.2em; padding: 10px 20px;
+            background-color: var(--bg-card); color: var(--primary); border: 2px solid var(--primary);
+            border-radius: 8px; cursor: pointer; transition: all 0.2s;
+        }
+        .options button:hover { background-color: var(--primary); color: var(--text-main); }
+        .feedback { margin-top: 20px; text-align: center; font-size: 1.2em; font-weight: bold; }
+        .feedback.correct { color: var(--success); }
+        .feedback.incorrect { color: var(--error); }
+    </style>
+</body>
+</html>

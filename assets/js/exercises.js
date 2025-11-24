@@ -168,6 +168,46 @@ function checkAnswer(exerciseId, userAnswer) {
             correctAnswer = 'todas';
             explanation = 'Exato! 40/60 pode ser simplificado para 4/6 (dividindo por 10) ou para 20/30 (dividindo por 2). E 4/6 e 20/30 simplificam para 2/3.';
             break;
+        case 'ex41':
+            correctAnswer = '5/10';
+            explanation = 'Correto! 5/10 é o mesmo que 1/2, pois 5 é a metade de 10.';
+            break;
+        case 'ex42':
+            correctAnswer = 'qualquer';
+            explanation = 'Isso mesmo! Podemos multiplicar por qualquer número (diferente de zero) para achar uma fração equivalente.';
+            break;
+        case 'ex43':
+            correctAnswer = '6';
+            explanation = 'Para o 4 virar 8, multiplicamos por 2. Então, temos que fazer o mesmo em cima: 3 * 2 = 6.';
+            break;
+        case 'ex44':
+            correctAnswer = '1/2';
+            explanation = 'Se dividirmos 10 e 20 por 10, achamos a fração equivalente e simplificada 1/2.';
+            break;
+        case 'ex45':
+            correctAnswer = 'nao';
+            explanation = 'Não são. Pela "prova do X", temos 2*5=10 e 3*4=12. Como os resultados são diferentes, não são equivalentes.';
+            break;
+        case 'ex46':
+            correctAnswer = '4/10';
+            explanation = 'Correto. 1/3 é equivalente a 2/6 (x2) e 3/9 (x3), mas não a 4/10.';
+            break;
+        case 'ex47':
+            correctAnswer = 'equivalente';
+            explanation = 'Exato! Simplificar é achar a fração equivalente com os menores números possíveis.';
+            break;
+        case 'ex48':
+            correctAnswer = '24';
+            explanation = 'Para o 5 virar 20, multiplicamos por 4. Então, embaixo fazemos o mesmo: 6 * 4 = 24.';
+            break;
+        case 'ex49':
+            correctAnswer = '6/14';
+            explanation = 'Se multiplicarmos 3 e 7 por 2, obtemos 6/14.';
+            break;
+        case 'ex50':
+            correctAnswer = 'sim';
+            explanation = 'Perfeito! A "prova do X" mostra: 1*15 = 15 e 5*3 = 15. Resultados iguais, frações equivalentes!';
+            break;
         // Adicione mais casos para outros exercícios aqui
     }
 

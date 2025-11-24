@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Denominadores Diferentes - Metemática</title>
+    <title>Aula: Denominadores Diferentes - Metemática</title>
     <link rel="stylesheet" href="../../assets/css/style.css">
     <link rel="stylesheet" href="../../assets/css/responsive.css">
     <link rel="stylesheet" href="../../assets/css/fractions.css">
@@ -12,64 +12,85 @@
     <div class="container">
         <a href="../../index.html" class="btn-secondary" style="margin-bottom: 20px; display: inline-block;">⬅️ Voltar ao Início</a>
         
-        <h1>Soma e Subtração (Denominadores Diferentes)</h1>
-        <p class="subtitle">O desafio do MMC!</p>
+        <h1>Aula 2: O Desafio dos Denominadores Diferentes</h1>
+        <p class="subtitle">Como somar fatias de pizzas de tamanhos diferentes?</p>
 
-        <div class="content-card">
-            <h2>O Problema</h2>
-            <p>Não podemos somar ou subtrair frações que têm denominadores diferentes diretamente. É como tentar somar fatias de pizzas de tamanhos diferentes. Primeiro, precisamos deixar os denominadores <strong>iguais</strong>.</p>
+        <div class="content-card friendly-intro">
+            <h2>Ana Luisa, e agora? 🤔</h2>
+            <p>Na aula passada, somar e subtrair frações foi fácil porque as pizzas eram cortadas em pedaços do mesmo tamanho (denominadores iguais).</p>
+            <p>Mas e se você comeu <strong>1/2</strong> de uma pizza e sua amiga comeu <strong>1/3</strong> de outra pizza? Não podemos simplesmente somar 1+1, porque os tamanhos dos pedaços ("meios" e "terços") são diferentes!</p>
+            <p>O nosso trabalho aqui é: <strong>deixar os denominadores iguais antes de fazer a conta.</strong></p>
         </div>
 
         <div class="content-card">
-            <h2>A Solução: O MMC (Mínimo Múltiplo Comum)</h2>
-            <p>Para igualar os denominadores, usamos o MMC. O objetivo é achar o menor número que seja múltiplo dos dois denominadores.</p>
-            <p><strong>Passo 1: Encontrar o MMC.</strong></p>
-            <p>Vamos usar o exemplo: <strong>1/3 + 2/5</strong>. Os denominadores são 3 e 5. Qual o MMC entre 3 e 5? Fatoramos eles:</p>
-            <pre>3, 5 | 3
-1, 5 | 5
-1, 1 | MMC = 3 * 5 = 15</pre>
-            <p>O novo denominador para ambas as frações será <strong>15</strong>.</p>
+            <h2>A Ferramenta Mágica: MMC (Mínimo Múltiplo Comum) 🧙‍♂️</h2>
+            <p>Para achar um denominador igual para todos, usamos o MMC. Ele encontra o "ponto de encontro" perfeito para os denominadores diferentes.</p>
+            <p>Vamos usar o nosso exemplo: <strong>1/2 + 1/3</strong>. Os denominadores são 2 e 3.</p>
         </div>
-        
-        <div class="content-card">
-            <h2>Passo 2: A Regra do "Divide pelo de baixo, multiplica pelo de cima"</h2>
-            <p>Agora, transformamos as frações originais em frações equivalentes com o novo denominador (15).</p>
+
+        <div class="content-card step-by-step">
+            <h2>Passo 1: Calcular o MMC</h2>
+            <p>Vamos fatorar os denominadores (2 e 3) para achar o MMC.</p>
+            <pre>2, 3 | 2  (Começamos dividindo por 2)
+1, 3 | 3  (Agora dividimos por 3)
+1, 1 | Chegamos ao fim!</pre>
+            <p>Agora, multiplicamos os números que usamos para dividir: <strong>2 * 3 = 6</strong>.</p>
+            <p>Ótimo! O nosso novo denominador comum, o "sobrenome" que as duas frações vão ter, é <strong>6</strong>.</p>
+        </div>
+
+        <div class="content-card step-by-step">
+            <h2>Passo 2: A Regra do "Divide e Multiplica" 🤓</h2>
+            <p>Agora precisamos transformar as frações velhas (1/2 e 1/3) em frações novas com o denominador 6. A gente faz isso para cada uma delas:</p>
             
-            <p><strong>Para a primeira fração (1/3):</strong></p>
-            <p>1. Pegue o MMC (15) e divida pelo denominador antigo (3): 15 ÷ 3 = 5.</p>
-            <p>2. Multiplique o resultado (5) pelo numerador antigo (1): 5 * 1 = 5.</p>
-            <p>A nova fração é <strong>5/15</strong>.</p>
+            <p><strong>Transformando a primeira fração (1/2):</strong></p>
+            <p>1. <strong>Divide</strong> o MMC pelo denominador antigo: 6 ÷ 2 = 3.</p>
+            <p>2. <strong>Multiplica</strong> o resultado pelo numerador antigo: 3 * 1 = 3.</p>
+            <p>Pronto! A nova fração é <span class="fraction"><span class="numerator">3</span><span class="denominator">6</span></span>. (Percebe como 3/6 é o mesmo que 1/2?)</p>
+            
+            <hr style="border-color: #333; margin: 20px 0;">
 
-            <p><strong>Para a segunda fração (2/5):</strong></p>
-            <p>1. Pegue o MMC (15) e divida pelo denominador antigo (5): 15 ÷ 5 = 3.</p>
-            <p>2. Multiplique o resultado (3) pelo numerador antigo (2): 3 * 2 = 6.</p>
-            <p>A nova fração é <strong>6/15</strong>.</p>
+            <p><strong>Transformando a segunda fração (1/3):</strong></p>
+            <p>1. <strong>Divide</strong> o MMC pelo denominador antigo: 6 ÷ 3 = 2.</p>
+            <p>2. <strong>Multiplica</strong> o resultado pelo numerador antigo: 2 * 1 = 2.</p>
+            <p>Pronto! A nova fração é <span class="fraction"><span class="numerator">2</span><span class="denominator">6</span></span>.</p>
         </div>
 
-        <div class="content-card">
-            <h2>Passo 3: Somar as Novas Frações</h2>
-            <p>Agora que os denominadores são iguais, usamos a regra que já conhecemos:</p>
-            <div class="fraction-example">
-                <span class="fraction"><span class="numerator">5</span><span class="denominator">15</span></span>
+        <div class="content-card step-by-step">
+            <h2>Passo 3: A Conta Final! ✅</h2>
+            <p>Agora que as duas frações têm o mesmo "sobrenome", voltamos para a Aula 1!</p>
+            <div class="fraction-example final-result">
+                <span class="fraction"><span class="numerator">3</span><span class="denominator">6</span></span>
                 <span class="operator">+</span>
-                <span class="fraction"><span class="numerator">6</span><span class="denominator">15</span></span>
+                <span class="fraction"><span class="numerator">2</span><span class="denominator">6</span></span>
                 <span class="operator">=</span>
-                <span class="fraction"><span class="numerator">11</span><span class="denominator">15</span></span>
+                <span class="fraction"><span class="numerator">5</span><span class="denominator">6</span></span>
             </div>
-            <p>O mesmo processo vale para a subtração!</p>
+            <p>É isso! Mantemos o denominador 6 e somamos os novos numeradores (3+2=5).</p>
+        </div>
+
+        <div class="content-card summary">
+            <h2>Resumo da Aula 📝</h2>
+            <p>Se os denominadores são <strong>diferentes</strong>:</p>
+            <p>1. <strong>Ache o MMC</strong> dos denominadores. Esse será o novo denominador de todo mundo.</p>
+            <p>2. Para cada fração, aplique a regra: <strong>"Divide o MMC pelo de baixo, multiplica o resultado pelo de cima"</strong> para achar o novo numerador.</p>
+            <p>3. Com as frações novas e de denominadores iguais, é só somar ou subtrair os numeradores e repetir o denominador.</p>
         </div>
 
         <div class="action-buttons">
-            <a href="macetes.html" class="btn-secondary">Ver Macetes 💡</a>
-            <a href="exercicios.html" class="btn-primary">Praticar com Exercícios ✏️</a>
+            <a href="macetes.html" class="btn-secondary">Quero Macetes! 💡</a>
+            <a href="exercicios.html" class="btn-primary">Estou Pronta para Praticar! ✏️</a>
         </div>
     </div>
     <style>
-        .content-card { background: #121212; padding: 20px; border-radius: 10px; margin-bottom: 20px; border-left: 4px solid var(--primary); }
-        .fraction-example { display: flex; align-items: center; justify-content: center; font-size: 1.5em; margin: 20px 0; flex-wrap: wrap; }
-        .operator { margin: 0 15px; font-weight: bold; color: var(--primary); }
+        .content-card { background: #121212; padding: 25px; border-radius: 10px; margin-bottom: 20px; border-left: 5px solid var(--primary); }
+        .friendly-intro, .summary { border-left-color: var(--warning); }
+        .step-by-step p { margin-bottom: 10px; }
+        .step-by-step p strong { color: var(--primary-hover); }
+        .fraction-example { display: flex; align-items: center; justify-content: center; font-size: 1.8em; margin: 25px 0; flex-wrap: wrap; padding: 15px; background: #000; border-radius: 8px;}
+        .final-result { font-size: 2em; }
+        .operator { margin: 0 20px; font-weight: bold; color: var(--primary); }
         .action-buttons { text-align: center; margin-top: 30px; }
-        pre { background: #000; padding: 10px; border-radius: 5px; white-space: pre-wrap; color: var(--text-secondary); }
+        pre { background: #000; padding: 10px; border-radius: 5px; white-space: pre-wrap; color: var(--text-secondary); font-size: 1.2em; text-align: center; }
     </style>
 </body>
 </html>
